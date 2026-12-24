@@ -11,7 +11,7 @@ class Page{
 	protected $errors = [];
 	protected $headers = [];
 
-	function __construct($url, array $headers, array $arrayData = NULL){
+	function __construct($url, array $headers, ?array $arrayData = NULL){
 		$this->sendRequest($url, $headers, $arrayData);
 	}
 
