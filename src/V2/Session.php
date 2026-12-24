@@ -8,11 +8,11 @@ class Session{
 	protected $userId = NULL;
 	protected $accessToken = NULL;
 
-	function __construct(array $auth = NULL){
+	function __construct(?array $auth = NULL){
 		$this->setAuth($auth);
 	}
 
-	protected function setAuth(array $auth = NULL){
+	protected function setAuth(?array $auth = NULL){
 		if(is_null($auth)){
 			$auth = [];
 
