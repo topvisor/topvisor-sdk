@@ -15,7 +15,7 @@ class Pen{
 	protected $limit = [];
 	protected $offset = [];
 
-	function __construct(Session $TVSession, $oper, $moduleName, $methodName = NULL, array $arrayData = NULL){
+	function __construct(Session $TVSession, $oper, $moduleName, $methodName = NULL, ?array $arrayData = NULL){
 		$this->TVSession = $TVSession;
 
 		switch($oper){

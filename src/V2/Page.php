@@ -11,11 +11,11 @@ class Page{
 	protected $errors = [];
 	protected $headers = [];
 
-	function __construct($url, array $headers, array $arrayData = NULL){
+	function __construct($url, array $headers, ?array $arrayData = NULL){
 		$this->sendRequest($url, $headers, $arrayData);
 	}
 
-	protected function sendRequest($url, array $headers, array $arrayData = NULL){
+	protected function sendRequest($url, array $headers, ?array $arrayData = NULL){
 		$this->headers = [];
 		$this->errors = [];
 		$this->messages = [];
