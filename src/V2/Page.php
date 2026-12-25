@@ -53,8 +53,6 @@ class Page{
 					$this->setResult($response);
 			}
 		}
-
-		curl_close($ch);
 	}
 
 	protected function setResult($response){
