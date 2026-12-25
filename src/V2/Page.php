@@ -53,10 +53,6 @@ class Page{
 					$this->setResult($response);
 			}
 		}
-
-		if (PHP_VERSION_ID < 80000) {
-			curl_close($ch);
-		}
 	}
 
 	protected function setResult($response){
